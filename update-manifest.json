@@ -5,10 +5,10 @@
   "apkUrl": "https://github.com/shanzfy/mytoolbd/releases/download/v1.2.0/mytoolbd-release.apk",
   "fallbackUrl": "https://github.com/shanzfy/mytoolbd/releases/latest/download/mytoolbd-release.apk",
   "releasePageUrl": "https://github.com/shanzfy/mytoolbd/releases/tag/v1.2.0",
-  "sha256": "a2e1315b7ab161d62c21283c759138fbc677b93dbdd9a29276078432e719f1d8",
-  "fileSizeBytes": 4026572,
+  "sha256": "d154b02cd9215ff196034a74f5253031b4820a07665da056a36bc9decf5fa7e2",
+  "fileSizeBytes": 4036227,
   "minVersionCode": 1,
   "minAndroidSdk": 24,
   "mandatory": false,
-  "publishedAt": "2026-12-04T18:54:27Z"
+  "publishedAt": "2026-12-05T18:58:48Z"
 }
