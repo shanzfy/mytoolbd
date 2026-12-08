@@ -1,14 +1,14 @@
 {
-  "version": "1.2.0",
-  "versionCode": 120,
-  "releaseNotes": "mytoolbd Android v1.2.0: Offline-first utilities, cached visited tools, and verified native in-app APK updates.",
-  "apkUrl": "https://github.com/shanzfy/mytoolbd/releases/download/v1.2.0/mytoolbd-release.apk",
+  "version": "1.2.1",
+  "versionCode": 121,
+  "releaseNotes": "mytoolbd Android v1.2.1: Automatic Update/Later popup, offline-first utilities, cached visited tools, and verified native in-app APK download & install.",
+  "apkUrl": "https://github.com/shanzfy/mytoolbd/releases/download/v1.2.1/mytoolbd-release.apk",
   "fallbackUrl": "https://github.com/shanzfy/mytoolbd/releases/latest/download/mytoolbd-release.apk",
-  "releasePageUrl": "https://github.com/shanzfy/mytoolbd/releases/tag/v1.2.0",
-  "sha256": "db4c54a766de946e7181dd8c31096ce3760561521670fce050271d272ea7cd4b",
-  "fileSizeBytes": 4094382,
+  "releasePageUrl": "https://github.com/shanzfy/mytoolbd/releases/tag/v1.2.1",
+  "sha256": "d4d0bff8fd38b5623d4afa5a3868aec598b11533147af15433ce706b864be2ff",
+  "fileSizeBytes": 4095734,
   "minVersionCode": 1,
   "minAndroidSdk": 24,
   "mandatory": false,
-  "publishedAt": "2026-12-05T22:45:45Z"
+  "publishedAt": "2026-12-08T16:07:55Z"
 }
