@@ -1,36 +1,68 @@
-# 📱 MyToolBD — Official Android App Releases
+<div align="center">
 
-Welcome to the official public release repository for the **MyToolBD** Android application! 🚀  
-Access handy everyday online tools, utilities, and digital solutions right from your Android device.
+# 📱 MyToolBD
 
-🌐 **Official Website:** [mytoolbd.vercel.app](https://mytoolbd.vercel.app)
+### All-in-One Smart Utilities & Digital Tools for Android
 
----
+[![Release v1.2.1](https://img.shields.io/badge/Release-v1.2.1-00b894?style=for-the-badge&logo=android&logoColor=white)](https://github.com/shanzfy/mytoolbd/releases/tag/v1.2.1)
+[![Total Releases](https://img.shields.io/badge/Releases-2-0984e3?style=for-the-badge&logo=github)](https://github.com/shanzfy/mytoolbd/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android-6c5ce7?style=for-the-badge)](https://github.com/shanzfy/mytoolbd/releases)
 
-## 📥 How to Download & Install
+<br>
 
-1. Go to the [**Releases**](https://github.com/shanzfy/mytoolbd/releases) section on the right side of this repository.
-2. Download the latest `MyToolBD-vX.X.X.apk` file under **Assets**.
-3. Open the downloaded `.apk` file on your Android phone.
-4. If prompted, allow **"Install from Unknown Sources"** in your device settings and tap **Install**.
+**[🚀 Get Latest Build (v1.2.1)](https://github.com/shanzfy/mytoolbd/releases/tag/v1.2.1)** &nbsp;•&nbsp; **[🌐 Open Web App](https://mytoolbd.vercel.app/)** &nbsp;•&nbsp; **[🐞 Report an Issue](https://github.com/shanzfy/mytoolbd/issues)**
 
----
-
-## ✨ Key Features
-
-- 🛠️ **All-in-One Utilities:** Fast, lightweight, and easy-to-use everyday web tools.
-- ⚡ **Smooth Performance:** Optimized mobile experience with clean UI/UX.
-- 🔄 **Regular Updates:** New tools and improvements added continuously.
+</div>
 
 ---
 
-## 🐛 Feedback & Bug Reports
+## 🎯 About the Project
 
-Found a bug or have a feature request?  
-Feel free to open an issue in the [**Issues**](https://github.com/shanzfy/mytoolbd/issues) tab or reach out via the website.
+**MyToolBD** is a fast, lightweight Android application designed to bring practical everyday online tools and smart utilities into one clean mobile experience. This repository serves as the official public distribution hub for signed APK releases, checksum verification (`mytoolbd-release.apk.sha256`), and app update metadata (`update-manifest.json`).
 
 ---
 
-<p align="center">
-  Developed with ❤️ by <a href="https://github.com/shanzfy"><strong>shan</strong></a> • Bangladesh 🇧🇩
-</p>
+## ✨ Core Highlights
+
+| Pillar | What It Delivers |
+| :--- | :--- |
+| **🛠️ Everyday Utilities** | Practical digital tools organized for quick daily use without switching across cluttered sites. |
+| **⚡ Lightweight & Fast** | Built for smooth performance, quick loading, and minimal overhead on Android devices. |
+| **🔄 Manifest-Driven Updates** | Structured release tracking via `update-manifest.json` alongside versioned GitHub releases. |
+| **🔐 Integrity Included** | SHA-256 checksums published with releases so users can verify file authenticity. |
+
+---
+
+## 📥 Installation Guide
+
+Follow these steps to install the latest release safely on your Android device:
+
+1. **Open Releases:** Go to **[mytoolbd Android v1.2.1](https://github.com/shanzfy/mytoolbd/releases/tag/v1.2.1)** (or browse all builds in **[Releases](https://github.com/shanzfy/mytoolbd/releases)**).
+2. **Download APK:** Download the APK asset attached to the latest release.
+3. **Allow Install Source:** If Android prompts you, enable **Install unknown apps** / *Install from Unknown Sources* for your browser or file manager.
+4. **Install & Launch:** Tap the downloaded file, complete installation, and launch **MyToolBD**.
+
+---
+
+## 📦 Repository Artifacts
+
+* `README.md` — Project overview, release instructions, and documentation.
+* `mytoolbd-release.apk.sha256` — SHA-256 checksum file for release integrity verification.
+* `update-manifest.json` — Release and update metadata for version **v1.2.1**.
+
+---
+
+## 🤝 Feedback & Support
+
+Have a feature idea, tool suggestion, or bug report?
+
+* Submit a detailed report under **[Issues](https://github.com/shanzfy/mytoolbd/issues)**.
+* Access the web experience directly at **[mytoolbd.vercel.app](https://mytoolbd.vercel.app/)**.
+
+---
+
+<div align="center">
+
+Built with ❤️ by **[shanzfy (shan)](https://github.com/shanzfy)** • Bangladesh 🇧🇩
+
+</div>
