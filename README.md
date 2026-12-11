@@ -4,14 +4,14 @@
 
 ### All-in-One Smart Utilities & Digital Tools for Android
 
-[![Release v1.2.1](https://img.shields.io/badge/Release-v1.2.1-2e7d32?style=for-the-badge&logo=android&logoColor=white)](https://github.com/shanzfy/mytoolbd/releases/tag/v1.2.1)
-[![Total Releases](https://img.shields.io/badge/Releases-2-388e3c?style=for-the-badge&logo=github)](https://github.com/shanzfy/mytoolbd/releases)
-[![Platform](https://img.shields.io/badge/Platform-Android-43a047?style=for-the-badge)](https://github.com/shanzfy/mytoolbd/releases)
+[![Release v1.2.1](https://img.shields.io/badge/Release-v1.2.1-0d9488?style=for-the-badge&logo=android&logoColor=white)](https://github.com/shanzfy/mytoolbd/releases/tag/v1.2.1)
+[![Total Releases](https://img.shields.io/badge/Releases-2-0891b2?style=for-the-badge&logo=github)](https://github.com/shanzfy/mytoolbd/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android-06b6d4?style=for-the-badge)](https://github.com/shanzfy/mytoolbd/releases)
 
 <br>
 
 <a href="https://github.com/shanzfy/mytoolbd/releases/tag/v1.2.1">
-  <img src="https://img.shields.io/badge/Download%20APK%20(v1.2.1)-b9f6ca?style=for-the-badge&logo=android&logoColor=1b5e20&labelColor=e8f5e9" alt="Download APK v1.2.1" />
+  <img src="https://img.shields.io/badge/Download%20APK%20(v1.2.1)-06b6d4?style=for-the-badge&logo=android&logoColor=ffffff&labelColor=0d9488" alt="Download APK v1.2.1" />
 </a>
 
 <br><br>
