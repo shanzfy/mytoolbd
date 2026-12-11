@@ -1,19 +1,17 @@
 <div align="center">
 
-<img src="./assets/icon.png" alt="MyToolBD Official Icon" width="96" height="96" />
-
 # MyToolBD
 
 ### All-in-One Smart Utilities & Digital Tools for Android
 
 [![Release v1.2.1](https://img.shields.io/badge/Release-v1.2.1-0d9488?style=for-the-badge&logo=android&logoColor=white)](https://github.com/shanzfy/mytoolbd/releases/tag/v1.2.1)
-[![Total Releases](https://img.shields.io/badge/Releases-2-0d9488?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shanzfy/mytoolbd/releases)
-[![Platform](https://img.shields.io/badge/Platform-Android-06b6d4?style=for-the-badge&logoColor=white)](https://github.com/shanzfy/mytoolbd/releases)
+[![Total Releases](https://img.shields.io/badge/Releases-2-0f766e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shanzfy/mytoolbd/releases)
+[![Platform](https://img.shields.io/badge/Platform-Android-10b981?style=for-the-badge&logoColor=white)](https://github.com/shanzfy/mytoolbd/releases)
 
 <br>
 
 <a href="https://github.com/shanzfy/mytoolbd/releases/tag/v1.2.1">
-  <img src="https://img.shields.io/badge/Download%20APK%20(v1.2.1)-06b6d4?style=for-the-badge&logo=android&logoColor=ffffff&labelColor=0d9488" alt="Download APK v1.2.1" />
+  <img src="https://img.shields.io/badge/Download%20APK%20(v1.2.1)-10b981?style=for-the-badge&logo=android&logoColor=ffffff&labelColor=0d9488" alt="Download APK v1.2.1" />
 </a>
 
 <br><br>
