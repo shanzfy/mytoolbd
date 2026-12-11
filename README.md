@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="YOUR_ICON_URL_OR_PATH" alt="MyToolBD Official Icon" width="96" height="96" />
+
 # MyToolBD
 
 ### All-in-One Smart Utilities & Digital Tools for Android
